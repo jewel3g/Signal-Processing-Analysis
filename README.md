@@ -6,3 +6,7 @@ Captured ADC signals from sensors or test equipment and processed in Python.  Ap
 Record sampling rate, units, windowing and reference signals.
 
 [Engineering portfolio](https://jewel3g.github.io). Production readiness is not independently verified.
+
+## Reproducible DSP validation
+
+Record sample rate, ADC resolution, units and acquisition bandwidth for every dataset. Verify FFT amplitude scaling using a synthetic reference tone, window coherent gain and known noise inputs. Compare filters against frequency-response targets and report transient behavior. For EMC applications distinguish exploratory spectra from calibrated compliance measurements.
